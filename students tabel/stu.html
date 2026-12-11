@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stu.css">
+
+</head>
+<body>
+    
+    <center>
+        <h1>Javascript Array Methods  Practice Quiz </h1>
+            <button id="load">Load Students</button>
+
+        <div class="box1">
+            <h2>
+            <div class="box2">Student Management System</div>
+            </h2>
+            <p id="message"></p>
+            <div class="box3">
+                <div class="box4">
+             
+                <h3>Student list</h3>
+                <div class="box5">
+                <input type="text" id="searching" placeholder="search by name....">
+                <button id="search">Search</button>
+                <input type="text" id="dep" placeholder="search by deparment...">
+                <button id="searchdep">Search Department</button>
+                <button id="add">Add students</button>
+                <div id="studentform" style="display: none;">
+                <input type="text" id="name" placeholder="name">
+                <input type="text" id="Department" placeholder="Department">
+                <input type="number" id="Age" placeholder="Age">
+                <input type="number" id="Mark" placeholder="mark">
+                <input type="number" id="fee" placeholder="fees">
+                <input type="text" id="Status" placeholder="status">
+                <button id="bt">save</button>
+                </div>
+
+                
+                </div>
+            </div>
+        
+            <table id="st">
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Age</th>
+                    <th>Mark</th>
+                    <th>Fees</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+                </thead>
+                <tbody id="tbody">
+                
+                </tbody>
+            </table>
+            <div id="total1">
+                <h3>Total Students: <span id="total">0</span></h3>
+
+               <h3>Total Fees: ₹<span id="totalfees">0</span></h3>
+            
+            </div>
+            </div>
+        </div>
+    </center>
+    <script src="stu.js"></script>
+</body>
+</html>
